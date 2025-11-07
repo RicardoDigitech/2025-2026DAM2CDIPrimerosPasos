@@ -1,24 +1,120 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="_025_2026_DAM_2C_DI_Primeros_Pasos" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kns-Pa-n34">
+                                <rect key="frame" x="16" y="408.66666666666669" width="361" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="APRIETA"/>
+                                <connections>
+                                    <action selector="btnAprieta:" destination="BYZ-38-t0r" eventType="touchUpInside" id="3Sb-a3-IJE"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0 veces" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="L94-OZ-EQI">
+                                <rect key="frame" x="16" y="118" width="361" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="bezel" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ltT-qu-P3o">
+                                <rect key="frame" x="16" y="451.66666666666669" width="361" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="mcM-jW-bwV"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" textContentType="email"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="bezel" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gFG-Jj-1xH">
+                                <rect key="frame" x="16" y="493.66666666666669" width="361" height="34.333333333333314"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34.333333333333314" id="JHT-ff-N1V"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES" textContentType="password"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="oqI-JT-btz">
+                                <rect key="frame" x="16" y="536" width="361" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="REGISTRAR USUARIO"/>
+                                <connections>
+                                    <action selector="btnRegistrar:" destination="BYZ-38-t0r" eventType="touchUpInside" id="DuZ-ft-5oC"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KYz-WH-VnV">
+                                <rect key="frame" x="16" y="749" width="361" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="IR A LA SEGUNDA"/>
+                                <connections>
+                                    <segue destination="Yx3-ey-ws4" kind="show" id="R0E-ag-T9w"/>
+                                </connections>
+                            </button>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="gFG-Jj-1xH" firstAttribute="leading" secondItem="oqI-JT-btz" secondAttribute="leading" id="6vc-zY-bib"/>
+                            <constraint firstItem="L94-OZ-EQI" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailingMargin" id="9qB-P8-3nE"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="oqI-JT-btz" secondAttribute="bottom" constant="213" id="Be3-Dr-gBe"/>
+                            <constraint firstItem="kns-Pa-n34" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="Bx4-dg-zuV"/>
+                            <constraint firstItem="L94-OZ-EQI" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="GK4-0Y-FaR"/>
+                            <constraint firstItem="kns-Pa-n34" firstAttribute="leading" secondItem="ltT-qu-P3o" secondAttribute="leading" id="JJg-vQ-npK"/>
+                            <constraint firstItem="ltT-qu-P3o" firstAttribute="trailing" secondItem="gFG-Jj-1xH" secondAttribute="trailing" id="LE3-U0-PVN"/>
+                            <constraint firstItem="L94-OZ-EQI" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="Q94-u0-ekK"/>
+                            <constraint firstItem="L94-OZ-EQI" firstAttribute="leading" secondItem="kns-Pa-n34" secondAttribute="leading" id="QEm-Rh-gip"/>
+                            <constraint firstItem="gFG-Jj-1xH" firstAttribute="trailing" secondItem="oqI-JT-btz" secondAttribute="trailing" id="VBl-Um-ayC"/>
+                            <constraint firstItem="kns-Pa-n34" firstAttribute="trailing" secondItem="ltT-qu-P3o" secondAttribute="trailing" id="ewo-8M-Npl"/>
+                            <constraint firstItem="oqI-JT-btz" firstAttribute="top" secondItem="gFG-Jj-1xH" secondAttribute="bottom" constant="8" id="exG-pa-gUn"/>
+                            <constraint firstItem="gFG-Jj-1xH" firstAttribute="top" secondItem="ltT-qu-P3o" secondAttribute="bottom" constant="8.0000000000000568" id="jQF-Ts-0cD"/>
+                            <constraint firstItem="ltT-qu-P3o" firstAttribute="top" secondItem="kns-Pa-n34" secondAttribute="bottom" constant="8" id="jsi-OY-Cbr"/>
+                            <constraint firstItem="ltT-qu-P3o" firstAttribute="leading" secondItem="gFG-Jj-1xH" secondAttribute="leading" id="vYz-sd-1hI"/>
+                            <constraint firstItem="L94-OZ-EQI" firstAttribute="trailing" secondItem="kns-Pa-n34" secondAttribute="trailing" id="wNF-cf-wbE"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="lblVeces" destination="L94-OZ-EQI" id="lBk-aB-Ojb"/>
+                        <outlet property="txtEmail" destination="ltT-qu-P3o" id="10M-9R-b2a"/>
+                        <outlet property="txtPassword" destination="gFG-Jj-1xH" id="zcj-me-ggI"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="-103" y="120"/>
+        </scene>
+        <!--Secundaria View Controller-->
+        <scene sceneID="k3V-tc-DMA">
+            <objects>
+                <viewController id="Yx3-ey-ws4" customClass="SecundariaViewController" customModule="_025_2026_DAM_2C_DI_Primeros_Pasos" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="sDe-ia-3bf">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="URt-DF-bcd"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="gxl-fT-HRl"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="vU1-sL-ufy" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="969" y="120"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>

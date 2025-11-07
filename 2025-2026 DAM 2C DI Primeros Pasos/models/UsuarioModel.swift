@@ -6,3 +6,10 @@
 //
 
 import Foundation
+
+struct UsuarioModel {
+    
+    var email: String
+    var password: String
+    
+}

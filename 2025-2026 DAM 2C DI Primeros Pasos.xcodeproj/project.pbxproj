@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8C2CD7782EBBA03A00FD50BE /* Toast in Frameworks */ = {isa = PBXBuildFile; productRef = 8C2CD7772EBBA03A00FD50BE /* Toast */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		8C2CD75E2EBB9C5A00FD50BE /* 2025-2026 DAM 2C DI Primeros Pasos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "2025-2026 DAM 2C DI Primeros Pasos.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8C2CD7782EBBA03A00FD50BE /* Toast in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = "2025-2026 DAM 2C DI Primeros Pasos";
 			packageProductDependencies = (
+				8C2CD7772EBBA03A00FD50BE /* Toast */,
 			);
 			productName = "2025-2026 DAM 2C DI Primeros Pasos";
 			productReference = 8C2CD75E2EBB9C5A00FD50BE /* 2025-2026 DAM 2C DI Primeros Pasos.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = 8C2CD7552EBB9C5A00FD50BE;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8C2CD7762EBBA03A00FD50BE /* XCRemoteSwiftPackageReference "Toast-Swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8C2CD75F2EBB9C5A00FD50BE /* Products */;
 			projectDirPath = "";
@@ -341,6 +350,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8C2CD7762EBBA03A00FD50BE /* XCRemoteSwiftPackageReference "Toast-Swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/scalessec/Toast-Swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.1.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8C2CD7772EBBA03A00FD50BE /* Toast */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8C2CD7762EBBA03A00FD50BE /* XCRemoteSwiftPackageReference "Toast-Swift" */;
+			productName = Toast;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8C2CD7562EBB9C5A00FD50BE /* Project object */;
 }

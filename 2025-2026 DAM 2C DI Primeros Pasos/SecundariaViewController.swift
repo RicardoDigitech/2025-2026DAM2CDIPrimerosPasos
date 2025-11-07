@@ -11,19 +11,22 @@ class SecundariaViewController: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-
-        // Do any additional setup after loading the view.
+        print("Estoy en \(#function) del secundario")
     }
     
-
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+    override func viewWillAppear(_ animated: Bool) {
+        print("Estoy en \(#function) del secundario")
     }
-    */
-
+    
+    override func viewDidAppear(_ animated: Bool) {
+        print("Estoy en \(#function) del secundario")
+    }
+    
+    override func viewWillDisappear(_ animated: Bool) {
+        print("Estoy en \(#function) del secundario")
+    }
+    
+    override func viewDidDisappear(_ animated: Bool) {
+        print("Estoy en \(#function) del secundario")
+    }
 }
